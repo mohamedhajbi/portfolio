@@ -80,3 +80,4 @@ It's a static site: `npm run build` produces `dist/`.
 - **Vercel / Netlify**: import the repo; build command `npm run build`, output `dist`.
 - **Cloudflare Pages / Workers** (like the reference site): build command `npm run build`, output directory `dist`.
 - **GitHub Pages**: set `base: '/<repo-name>/'` in `vite.config.ts`, then publish `dist/`.
+
